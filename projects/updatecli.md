@@ -9,7 +9,7 @@ issues: [4755]
 updated: "2026-04-05T11:52:34Z"
 matrix_rooms: [https://matrix.to/#/#Updatecli_community:gitter.im, https://matrix.to/#/#updatecli:matrix.org]
 exodus_score: 3
-last_scanned: "2026-11-28T15:03:48Z"
+last_scanned: "2026-11-28T23:22:46Z"
 ---
 
 A Declarative Update Policy Engine

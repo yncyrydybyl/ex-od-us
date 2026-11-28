@@ -9,7 +9,7 @@ updated: "2024-10-13T14:35:21Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#homeworld-sdl:matrix.org]
 exodus_score: 2
-last_scanned: "2026-10-23T03:25:38Z"
+last_scanned: "2026-11-28T23:22:46Z"
 ---
 
 ## Stats

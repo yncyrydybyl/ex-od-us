@@ -10,7 +10,7 @@ updated: "2026-04-04T06:47:11Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#AndrOBD:matrix.org]
 exodus_score: 3
-last_scanned: "2026-11-27T01:30:15Z"
+last_scanned: "2026-11-28T23:22:46Z"
 ---
 
 Android OBD diagnostics with any ELM327 adapter

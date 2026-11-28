@@ -10,7 +10,7 @@ updated: "2026-03-27T21:06:12Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#tree-sitter-chat:matrix.org]
 exodus_score: 3
-last_scanned: "2026-11-28T01:06:35Z"
+last_scanned: "2026-11-28T23:22:46Z"
 ---
 
 Rust grammar for tree-sitter
