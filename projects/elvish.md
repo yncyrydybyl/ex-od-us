@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#users:elv.sh]
 exodus_score: 6
-last_scanned: "2026-11-26T16:24:57Z"
+last_scanned: "2026-11-29T15:04:25Z"
 ---
 
 Powerful scripting language & versatile interactive shell

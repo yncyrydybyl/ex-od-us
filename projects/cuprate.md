@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-11-26T16:24:57Z"
+last_scanned: "2026-11-29T15:04:25Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#cuprate:monero.social]
 issues: [5749]
