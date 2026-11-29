@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#basicswap:matrix.org]
 exodus_score: 3
-last_scanned: "2026-11-28T23:22:46Z"
+last_scanned: "2026-11-29T05:41:01Z"
 ---
 
 Basic Atomic Swap Proof of Concept

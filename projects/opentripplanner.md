@@ -12,7 +12,7 @@ matrix_rooms:
   - "https://matrix.to/#/#opentripplanner:matrix.org"
   - "https://matrix.to/#/#opentripplanner_OpenTripPlanner:gitter.im"
 exodus_score: 3
-last_scanned: "2026-11-26T16:24:57Z"
+last_scanned: "2026-11-29T05:41:01Z"
 ---
 
 An open source multi-modal trip planner

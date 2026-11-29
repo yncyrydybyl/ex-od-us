@@ -10,7 +10,7 @@ updated: "2026-04-03T05:14:06Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#tldr-pages:matrix.org]
 exodus_score: 3
-last_scanned: "2026-11-28T23:22:46Z"
+last_scanned: "2026-11-29T05:41:01Z"
 ---
 
 Node.js command-line client for tldr pages 📚.
