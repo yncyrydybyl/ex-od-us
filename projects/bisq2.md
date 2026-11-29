@@ -9,7 +9,7 @@ updated: "2026-04-06T07:43:38Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#bisq.v2.dev:bitcoin.kyoto]
 exodus_score: 5
-last_scanned: "2026-11-25T01:55:18Z"
+last_scanned: "2026-11-29T23:42:46Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

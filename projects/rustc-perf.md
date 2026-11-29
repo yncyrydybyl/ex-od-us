@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-11-28T23:22:46Z"
+last_scanned: "2026-11-29T23:42:46Z"
 issues: [4440]
 updated: "2026-04-06T12:45:39Z"
 matrix_rooms: [https://matrix.to/#/#eza:gitter.im, https://matrix.to/#/#eza-community:gitter.im]

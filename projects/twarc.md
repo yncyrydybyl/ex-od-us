@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#docnow:matrix.org]
 exodus_score: 2
-last_scanned: "2026-11-29T05:41:01Z"
+last_scanned: "2026-11-29T23:42:46Z"
 ---
 
 A command line tool (and Python library) for archiving Twitter JSON

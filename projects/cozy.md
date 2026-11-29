@@ -10,7 +10,7 @@ updated: "2026-01-08T11:31:27Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#cozy:gnome.org]
 exodus_score: 4
-last_scanned: "2026-11-29T05:41:01Z"
+last_scanned: "2026-11-29T23:42:46Z"
 ---
 
 🎧 Listen to audio books 📚 on Linux
