@@ -8,7 +8,7 @@ status: Active
 issues: [6884]
 updated: "2026-04-03T17:21:58Z"
 exodus_score: 1
-last_scanned: "2026-11-28T23:22:46Z"
+last_scanned: "2026-11-30T06:15:08Z"
 matrix_rooms: [https://matrix.to/#/#neuron:matrix.org]
 ---
 

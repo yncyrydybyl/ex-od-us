@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#quranapp:matrix.org]
 exodus_score: 2
-last_scanned: "2026-11-29T15:04:25Z"
+last_scanned: "2026-11-30T06:15:08Z"
 ---
 
 An ad-free and privacy-focused app for exploring the Holy Qur’an.

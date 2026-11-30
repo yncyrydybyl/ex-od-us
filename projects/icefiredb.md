@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 1
-last_scanned: "2026-11-29T23:42:46Z"
+last_scanned: "2026-11-30T06:15:08Z"
 issues: [6597]
 updated: "2026-04-06T11:43:26Z"
 matrix_rooms: [https://matrix.to/#/#ipfs-space:ipfs.io]

@@ -8,8 +8,8 @@ status: Active
 issues: [3916]
 updated: "2025-11-03T19:42:58Z"
 exodus_score: 1
-last_scanned: "2026-11-29T15:04:25Z"
-matrix_rooms: [https://matrix.to/#/#rffmpeg:matrix.org]
+last_scanned: "2026-11-30T06:15:08Z"
+matrix_rooms: [https://matrix.to/#/#rffmpeg:matrix.org.svg]
 ---
 
 rffmpeg: remote SSH FFmpeg wrapper tool
