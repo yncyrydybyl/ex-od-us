@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-11-29T23:42:46Z"
+last_scanned: "2026-12-01T01:04:39Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#AnkiPandas_community:gitter.im]
 issues: [5175]

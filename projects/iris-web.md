@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#dfir-iris:matrix.org]
 exodus_score: 2
-last_scanned: "2026-11-28T23:22:46Z"
+last_scanned: "2026-12-01T01:04:39Z"
 ---
 
 Collaborative Incident Response platform

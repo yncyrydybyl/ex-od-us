@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#ataraxialinux:matrix.org]
 exodus_score: 2
-last_scanned: "2026-11-28T23:22:46Z"
+last_scanned: "2026-12-01T01:04:39Z"
 ---
 
 Simple and lightweight source-based multi-platform Linux distribution with musl libc.

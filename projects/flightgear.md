@@ -9,7 +9,7 @@ issues: [6232]
 updated: "2025-03-04T08:13:53Z"
 verified: true
 verified_note: repo alive, room not checked
-last_scanned: "2026-11-28T23:22:46Z"
+last_scanned: "2026-12-01T01:04:39Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#osgxr:hoganfam.uk]
 exodus_score: 4
