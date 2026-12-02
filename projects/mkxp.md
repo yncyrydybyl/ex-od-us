@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#rpgmaker:mapleshrine.eu]
 exodus_score: 5
-last_scanned: "2026-11-24T03:49:56Z"
+last_scanned: "2026-12-02T01:14:26Z"
 ---
 
 Free Software implementation of the Ruby Game Scripting System (RGSS)
