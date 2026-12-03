@@ -9,7 +9,7 @@ issues: [5859]
 updated: "2026-04-06T11:30:37Z"
 matrix_rooms: [https://matrix.to/#/#deskflow:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-02T01:14:26Z"
+last_scanned: "2026-12-03T06:16:08Z"
 ---
 
 Share a single keyboard and mouse between multiple computers.

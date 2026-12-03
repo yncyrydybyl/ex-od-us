@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#florisboard:matrix.org]
 exodus_score: 4
-last_scanned: "2026-11-30T06:15:08Z"
+last_scanned: "2026-12-03T06:16:08Z"
 ---
 
 An open-source keyboard for Android which respects your privacy. Currently in beta.

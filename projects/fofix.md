@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#fofix:matrix.org]
 exodus_score: 4
-last_scanned: "2026-11-30T06:15:08Z"
+last_scanned: "2026-12-03T06:16:08Z"
 ---
 
 Frets on Fire X: a fork of Frets on Fire with many added features and capabilities

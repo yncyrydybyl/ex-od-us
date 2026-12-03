@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-11-30T06:15:08Z"
+last_scanned: "2026-12-03T06:16:08Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#wg-tunnel-space:matrix.org]
 issues: [94]
