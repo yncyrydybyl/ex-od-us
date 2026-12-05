@@ -10,7 +10,7 @@ updated: "2026-04-06T12:48:45Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#poetry2nix:blad.is]
 exodus_score: 5
-last_scanned: "2026-11-30T06:15:08Z"
+last_scanned: "2026-12-05T19:53:38Z"
 ---
 
 Convert poetry projects to nix automagically [maintainer=] 
