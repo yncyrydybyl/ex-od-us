@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-11-20T14:54:41Z"
+last_scanned: "2026-12-06T05:52:24Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#lk2nd:postmarketos.org]
 issues: [6955]

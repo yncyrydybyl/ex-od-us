@@ -10,7 +10,7 @@ updated: "2026-02-21T08:57:52Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#stm32-rs:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-05T19:53:38Z"
+last_scanned: "2026-12-06T05:52:24Z"
 ---
 
 Embedded Rust device crates for STM32 microcontrollers
