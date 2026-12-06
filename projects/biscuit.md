@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#biscuit-auth:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-05T19:53:38Z"
+last_scanned: "2026-12-06T23:56:11Z"
 ---
 
 delegated, decentralized, capabilities based authorization token

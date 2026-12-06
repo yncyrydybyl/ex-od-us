@@ -10,7 +10,7 @@ updated: "2026-03-27T08:54:11Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 1
-last_scanned: "2026-12-06T15:16:17Z"
+last_scanned: "2026-12-06T23:56:11Z"
 matrix_rooms: [https://matrix.to/#/#organice:matrix.org]
 ---
 

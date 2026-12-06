@@ -10,7 +10,7 @@ updated: "2023-08-31T19:38:00Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#haskell-game:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-05T19:53:38Z"
+last_scanned: "2026-12-06T23:56:11Z"
 ---
 
 Haskell Tiny Game Jam
