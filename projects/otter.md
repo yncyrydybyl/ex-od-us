@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#otter:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-06T05:52:24Z"
+last_scanned: "2026-12-06T15:16:17Z"
 ---
 
 Music player for Funkwhale

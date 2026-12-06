@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#element-android:matrix.org, https://matrix.to/#/#element-android:matrix.org.svg]
 exodus_score: 6
-last_scanned: "2026-12-06T05:52:24Z"
+last_scanned: "2026-12-06T15:16:17Z"
 ---
 
 A Matrix collaboration client for Android.
