@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 3
-last_scanned: "2026-10-01T04:12:39Z"
+last_scanned: "2026-12-07T06:19:42Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#mlemappspace:matrix.org]
 issues: [6760]

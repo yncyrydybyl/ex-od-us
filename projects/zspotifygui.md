@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 2
-last_scanned: "2026-10-25T10:44:25Z"
+last_scanned: "2026-12-07T06:19:42Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#zspotify:matrix.org]
 issues: [4866]

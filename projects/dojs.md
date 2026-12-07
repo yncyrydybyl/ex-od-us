@@ -1,20 +1,14 @@
 ---
-name: "Dojs"
+name: Dojs
 description: "A MS-DOS Creative Coding IDE/platform based on JavaScript "
 repo: "https://github.com/SuperIlu/DOjS"
 platform: github
 categories: [Development]
-status: "Active"
+status: Active
 exodus_score: 4
-last_scanned: "2026-04-06T22:14:33Z"
-matrix_links:
-  - target: "#dojs:tchncs.de"
-    kind: room
-    via: matrix.to
-    source: anchor
-    quality: 7
-matrix_rooms:
-  - "https://matrix.to/#/#dojs:tchncs.de"
+last_scanned: "2026-12-07T06:19:42Z"
+matrix_links: []
+matrix_rooms: [https://matrix.to/#/#dojs:tchncs.de]
 issues: [5911]
 updated: "2025-11-22T15:47:48Z"
 ---

@@ -10,7 +10,7 @@ updated: "2023-05-02T04:19:05Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#construct:zemos.net.svg, https://matrix.to/#/#construct:zemos.net]
 exodus_score: 5
-last_scanned: "2026-11-30T06:15:08Z"
+last_scanned: "2026-12-07T06:19:42Z"
 ---
 
 More Matrix Than Matrix

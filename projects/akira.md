@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#akiraux:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-06T05:52:24Z"
+last_scanned: "2026-12-07T06:19:42Z"
 ---
 
 Native Linux App for UI and UX Design built in Vala and GTK
