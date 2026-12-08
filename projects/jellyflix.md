@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 2
-last_scanned: "2026-11-14T21:58:16Z"
+last_scanned: "2026-12-08T01:18:06Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#jellyflix-space:matrix.org]
 issues: [6735]

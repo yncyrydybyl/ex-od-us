@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-08-30T03:42:20Z"
+last_scanned: "2026-12-08T01:18:06Z"
 issues: [6351]
 updated: "2026-04-06T17:18:34Z"
 matrix_rooms: [https://matrix.to/#/#haskell.wasm:matrix.org]

@@ -10,7 +10,7 @@ updated: "2026-04-06T09:18:09Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 2
-last_scanned: "2026-12-03T06:16:08Z"
+last_scanned: "2026-12-08T01:18:06Z"
 matrix_rooms: [https://matrix.to/#/#distrobox:matrix.org]
 ---
 
