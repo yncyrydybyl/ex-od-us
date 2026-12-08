@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 3
-last_scanned: "2026-12-05T19:53:38Z"
+last_scanned: "2026-12-08T17:41:26Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#Jovian-Experiments:matrix.org]
 issues: [6753]

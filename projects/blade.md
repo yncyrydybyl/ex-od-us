@@ -9,7 +9,7 @@ issues: [5468]
 updated: "2026-03-29T19:27:11Z"
 matrix_rooms: [https://matrix.to/#/#blade-dev:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-06T05:52:24Z"
+last_scanned: "2026-12-08T17:41:26Z"
 ---
 
 Sharp and simple graphics library

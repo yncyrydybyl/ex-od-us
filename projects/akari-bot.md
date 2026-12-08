@@ -6,7 +6,7 @@ platform: github
 categories: [Integrations, Matrix]
 status: Active
 exodus_score: 0
-last_scanned: "2026-11-28T01:06:35Z"
+last_scanned: "2026-12-08T17:41:26Z"
 issues: [5131]
 updated: "2026-04-05T19:25:50Z"
 ---

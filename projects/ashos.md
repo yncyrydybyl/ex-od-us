@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#ashos:matrix.org]
 exodus_score: 2
-last_scanned: "2026-10-25T10:44:25Z"
+last_scanned: "2026-12-08T17:41:26Z"
 ---
 
 The immutable/mutable meta-distribution (universal bootstrapper)

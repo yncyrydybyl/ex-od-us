@@ -10,7 +10,7 @@ updated: "2023-03-04T05:35:10Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 1
-last_scanned: "2026-12-03T06:16:08Z"
+last_scanned: "2026-12-08T17:41:26Z"
 ---
 
 Free, open-source, peer-to-peer social application that helps you follow friends and discover new ones on Secure Scuttlebutt (SSB).

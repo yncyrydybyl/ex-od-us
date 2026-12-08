@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-11-17T01:36:05Z"
+last_scanned: "2026-12-08T17:41:26Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#cso2:matrix.leite.xyz]
 issues: [5743]

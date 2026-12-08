@@ -6,7 +6,7 @@ platform: github
 categories: [Integrations]
 status: Active
 exodus_score: 2
-last_scanned: "2026-12-05T19:53:38Z"
+last_scanned: "2026-12-08T17:41:26Z"
 issues: [4775]
 updated: "2022-05-21T19:19:02Z"
 ---
