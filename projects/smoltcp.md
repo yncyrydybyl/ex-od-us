@@ -10,7 +10,7 @@ updated: "2026-04-04T13:20:40Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#smoltcp:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-08T17:41:26Z"
+last_scanned: "2026-12-09T19:59:09Z"
 ---
 
 a smol tcp/ip stack

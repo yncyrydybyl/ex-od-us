@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-11-17T01:36:05Z"
+last_scanned: "2026-12-09T19:59:09Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#vmlinux-to-elf:matrix.org]
 issues: [4045]

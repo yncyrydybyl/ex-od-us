@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#fedify:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-08T17:41:26Z"
+last_scanned: "2026-12-09T19:59:09Z"
 ---
 
 ActivityPub server framework in TypeScript

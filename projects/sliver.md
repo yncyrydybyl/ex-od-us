@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-08T01:18:06Z"
+last_scanned: "2026-12-09T19:59:09Z"
 issues: [814]
 updated: "2026-04-02T16:17:38Z"
 verified: true
