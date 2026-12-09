@@ -10,7 +10,7 @@ updated: "2025-12-14T20:46:42Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 2
-last_scanned: "2026-12-07T06:19:42Z"
+last_scanned: "2026-12-09T03:14:37Z"
 matrix_rooms: [https://matrix.to/#/#chimehq:matrix.org]
 ---
 

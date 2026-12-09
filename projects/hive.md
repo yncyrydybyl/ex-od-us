@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#hive-std-nix:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-07T06:19:42Z"
+last_scanned: "2026-12-09T03:14:37Z"
 ---
 
 The secretly open NixOS-Society

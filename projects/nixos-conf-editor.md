@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-11-29T15:04:25Z"
+last_scanned: "2026-12-09T03:14:37Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#snowflakeos:matrix.org]
 issues: [6956]

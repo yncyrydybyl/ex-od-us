@@ -10,7 +10,7 @@ updated: "2025-08-29T11:14:59Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#transcribro:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-06T23:56:11Z"
+last_scanned: "2026-12-09T03:14:37Z"
 ---
 
 Private and on-device speech recognition keyboard and service for Android.

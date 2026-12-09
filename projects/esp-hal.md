@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#esp-rs:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-08T01:18:06Z"
+last_scanned: "2026-12-09T03:14:37Z"
 ---
 
 no_std Hardware Abstraction Layers for ESP32 microcontrollers
