@@ -9,7 +9,7 @@ issues: [4276]
 updated: "2026-04-02T12:27:50Z"
 matrix_rooms: [https://matrix.to/#/#precice_lobby:gitter.im]
 exodus_score: 3
-last_scanned: "2026-11-01T12:41:01Z"
+last_scanned: "2026-12-11T08:54:42Z"
 ---
 
 A coupling library and ecosystem for partitioned multi-physics and multi-scale simulations, including surface and volume coupling.

@@ -10,7 +10,7 @@ updated: "2025-04-27T00:39:53Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 3
-last_scanned: "2026-12-09T03:14:37Z"
+last_scanned: "2026-12-11T08:54:42Z"
 matrix_rooms: [https://matrix.to/#/#fragland:matrix.org]
 ---
 

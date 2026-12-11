@@ -10,7 +10,7 @@ updated: "2026-03-23T14:46:03Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#smol-rs:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-07T06:19:42Z"
+last_scanned: "2026-12-11T08:54:42Z"
 ---
 
 A small and fast async runtime for Rust

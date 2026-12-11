@@ -8,7 +8,7 @@ status: Active
 issues: [7185]
 updated: "2022-04-25T22:57:09Z"
 exodus_score: 1
-last_scanned: "2026-12-02T01:14:26Z"
+last_scanned: "2026-12-11T08:54:42Z"
 matrix_rooms: [https://matrix.to/#/#openfare:matrix.org]
 ---
 
