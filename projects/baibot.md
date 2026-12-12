@@ -6,7 +6,7 @@ platform: github
 categories: [Matrix]
 status: Active
 exodus_score: 5
-last_scanned: "2026-12-09T03:14:37Z"
+last_scanned: "2026-12-12T05:07:39Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#baibot:etke.cc]
 issues: [5418]

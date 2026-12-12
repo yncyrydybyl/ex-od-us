@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-09-01T16:03:49Z"
+last_scanned: "2026-12-12T05:07:39Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#arch4edu-general:libera.chat]
 issues: [5243]

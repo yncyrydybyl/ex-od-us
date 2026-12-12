@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#rust-embedded-graphics:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-11T08:54:42Z"
+last_scanned: "2026-12-12T05:07:39Z"
 ---
 
 MIPI Display Serial Interface unified driver

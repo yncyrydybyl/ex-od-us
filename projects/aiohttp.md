@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#aio-libs-space:matrix.org, https://matrix.to/#/#aio-libs:matrix.org]
 exodus_score: 5
-last_scanned: "2026-12-11T08:54:42Z"
+last_scanned: "2026-12-12T05:07:39Z"
 ---
 
 Asynchronous HTTP client/server framework for asyncio and Python
