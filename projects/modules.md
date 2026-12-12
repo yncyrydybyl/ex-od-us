@@ -10,7 +10,7 @@ updated: "2026-03-20T11:25:29Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#modules:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-11T08:54:42Z"
+last_scanned: "2026-12-12T21:35:07Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

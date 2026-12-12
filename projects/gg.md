@@ -8,7 +8,7 @@ status: Active
 issues: [6346]
 updated: "2023-06-23T15:19:32Z"
 exodus_score: 1
-last_scanned: "2026-12-11T08:54:42Z"
+last_scanned: "2026-12-12T21:35:07Z"
 ---
 
 General Golang Code Generator

@@ -10,7 +10,7 @@ updated: "2023-08-30T04:47:24Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#thirdroom-dev:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-11T08:54:42Z"
+last_scanned: "2026-12-12T21:35:07Z"
 ---
 
 Open, decentralised, immersive worlds built on Matrix
