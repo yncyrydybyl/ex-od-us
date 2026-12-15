@@ -10,7 +10,7 @@ updated: "2026-03-16T16:43:17Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#amaranth-lang:matrix.org]
 exodus_score: 4
-last_scanned: "2026-11-17T01:36:05Z"
+last_scanned: "2026-12-15T00:34:46Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

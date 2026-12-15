@@ -8,7 +8,7 @@ status: Active
 issues: [4810]
 updated: "2023-07-23T09:41:39Z"
 exodus_score: 1
-last_scanned: "2026-12-09T19:59:09Z"
+last_scanned: "2026-12-15T00:34:46Z"
 ---
 
 Weechat Matrix protocol script written in python

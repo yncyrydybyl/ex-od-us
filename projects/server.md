@@ -8,8 +8,8 @@ status: Active
 issues: [7210]
 updated: "2026-04-05T21:05:55Z"
 exodus_score: 1
-last_scanned: "2026-12-12T05:07:39Z"
-matrix_rooms: [https://matrix.to/#/#gotify:matrix.org]
+last_scanned: "2026-12-15T00:34:46Z"
+matrix_rooms: [https://matrix.to/#/#gotify:matrix.org.svg]
 ---
 
 A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)

@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-11-28T01:06:35Z"
+last_scanned: "2026-12-15T00:34:46Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#epics:epics-controls.org]
 issues: [6060]

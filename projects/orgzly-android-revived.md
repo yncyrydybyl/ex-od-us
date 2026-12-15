@@ -9,7 +9,7 @@ issues: [4159]
 updated: "2026-04-01T19:38:25Z"
 matrix_rooms: [https://matrix.to/#/#orgzly:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-09T19:59:09Z"
+last_scanned: "2026-12-15T00:34:46Z"
 ---
 
 Outliner for taking notes and managing to-do lists

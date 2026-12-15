@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#frigoligo:one.ems.host]
 exodus_score: 6
-last_scanned: "2026-12-12T05:07:39Z"
+last_scanned: "2026-12-15T00:34:46Z"
 ---
 
 Your articles with you
