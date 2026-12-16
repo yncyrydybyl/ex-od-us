@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 2
-last_scanned: "2026-11-27T01:30:15Z"
+last_scanned: "2026-12-16T16:43:04Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#habit-maker:matrix.org]
 issues: [6497]

@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#embassy-rs:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-09T03:14:37Z"
+last_scanned: "2026-12-16T16:43:04Z"
 ---
 
 Modern embedded framework, using Rust and async.
