@@ -10,7 +10,7 @@ updated: "2026-04-06T06:15:15Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 1
-last_scanned: "2026-12-16T16:43:04Z"
+last_scanned: "2026-12-16T23:46:20Z"
 ---
 
 💎 Amber the programming language compiled to Bash

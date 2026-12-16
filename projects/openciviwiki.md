@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#civi.wiki:matrix.org]
 exodus_score: 5
-last_scanned: "2026-10-25T10:44:25Z"
+last_scanned: "2026-12-16T23:46:20Z"
 ---
 
 Building a Better Democracy for the Internet Age

@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 6
-last_scanned: "2026-12-12T05:07:39Z"
+last_scanned: "2026-12-16T23:46:20Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#transitous:matrix.spline.de, https://matrix.to/#/#transitous:matrix.spline]
 issues: [4681]
