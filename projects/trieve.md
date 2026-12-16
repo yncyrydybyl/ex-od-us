@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#trieve-general:trieve.ai]
 exodus_score: 5
-last_scanned: "2026-12-09T19:59:09Z"
+last_scanned: "2026-12-16T01:55:23Z"
 ---
 
 All-in-one platform for search, recommendations, RAG, and analytics offered via API

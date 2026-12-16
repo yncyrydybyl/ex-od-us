@@ -10,7 +10,7 @@ updated: "2026-04-03T19:52:04Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#opendeck:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-09T19:59:09Z"
+last_scanned: "2026-12-16T01:55:23Z"
 ---
 
 Linux software for the Stream Deck with support for original Elgato Stream Deck plugins

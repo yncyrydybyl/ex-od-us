@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#ara:libera.chat]
 exodus_score: 5
-last_scanned: "2026-12-08T01:18:06Z"
+last_scanned: "2026-12-16T01:55:23Z"
 ---
 
 ARA Records Ansible and makes it easier to understand and troubleshoot.

@@ -9,7 +9,7 @@ issues: [7149]
 updated: "2026-04-06T16:34:28Z"
 matrix_rooms: [https://matrix.to/#/#npmlock2nix:nixos.dev.svg]
 exodus_score: 5
-last_scanned: "2026-12-15T00:34:46Z"
+last_scanned: "2026-12-16T01:55:23Z"
 ---
 
 A repository of NUR that combines all repositories [maintainer=@Mic92] 
