@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-16T01:55:23Z"
+last_scanned: "2026-12-17T12:23:55Z"
 issues: [6163]
 updated: "2026-04-06T16:34:58Z"
 matrix_rooms: [https://matrix.to/#/#rustc_codegen_gcc:matrix.org]
