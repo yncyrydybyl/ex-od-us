@@ -10,7 +10,7 @@ updated: "2026-03-27T07:50:28Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 3
-last_scanned: "2026-12-16T16:43:04Z"
+last_scanned: "2026-12-17T04:41:52Z"
 matrix_rooms: [https://matrix.to/#/#dnglab:matrix.org]
 ---
 

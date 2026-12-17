@@ -10,7 +10,7 @@ updated: "2026-03-22T19:55:13Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#quad-general:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-16T23:46:20Z"
+last_scanned: "2026-12-17T04:41:52Z"
 ---
 
 Cross platform rendering in Rust

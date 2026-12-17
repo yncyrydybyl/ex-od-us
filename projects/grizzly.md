@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 6
-last_scanned: "2026-12-15T00:34:46Z"
+last_scanned: "2026-12-17T04:41:52Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#fuzzing:mozilla.org]
 issues: [6476]

@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-12-07T06:19:42Z"
+last_scanned: "2026-12-17T04:41:52Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#package-url_Lobby:gitter.im]
 issues: [4303]

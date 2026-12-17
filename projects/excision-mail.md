@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#excision-mail:matrix.org]
 exodus_score: 5
-last_scanned: "2026-12-16T23:46:20Z"
+last_scanned: "2026-12-17T04:41:52Z"
 ---
 
 Fullstack, security focused, personal mail server based on OpenSMTPD for OpenBSD

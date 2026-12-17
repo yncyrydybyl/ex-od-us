@@ -10,7 +10,7 @@ updated: "2026-04-03T14:13:02Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#xlibredev:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-16T16:43:04Z"
+last_scanned: "2026-12-17T04:41:52Z"
 ---
 
 XLibre Xserver

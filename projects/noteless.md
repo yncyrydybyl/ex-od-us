@@ -10,7 +10,7 @@ updated: "2021-05-31T16:27:22Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#noteless:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-16T23:46:20Z"
+last_scanned: "2026-12-17T04:41:52Z"
 ---
 
 A Markdown-based note-taking app for mobile devices.
