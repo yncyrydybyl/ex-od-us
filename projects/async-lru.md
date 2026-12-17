@@ -10,8 +10,8 @@ updated: "2026-04-01T20:17:28Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 3
-last_scanned: "2026-12-17T12:23:55Z"
-matrix_rooms: [https://matrix.to/#/#aio-libs-space:matrix.org, https://matrix.to/#/#aio-libs:matrix.org]
+last_scanned: "2026-12-17T21:47:34Z"
+matrix_rooms: [https://matrix.to/#/#aio-libs:matrix.org]
 ---
 
 Simple LRU cache for asyncio
