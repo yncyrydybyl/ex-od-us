@@ -10,7 +10,7 @@ updated: "2026-02-08T04:40:28Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 2
-last_scanned: "2026-12-18T11:59:50Z"
+last_scanned: "2026-12-18T21:36:34Z"
 ---
 
 Lua Lisp Language

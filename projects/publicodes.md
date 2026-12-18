@@ -8,7 +8,7 @@ status: Active
 issues: [4298]
 updated: "2026-04-03T18:16:34Z"
 exodus_score: 1
-last_scanned: "2026-12-18T17:38:17Z"
+last_scanned: "2026-12-18T21:36:34Z"
 matrix_rooms: [https://matrix.to/#/#publicodes:matrix.org]
 ---
 
