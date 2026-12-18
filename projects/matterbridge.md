@@ -10,7 +10,7 @@ updated: "2024-12-12T00:20:34Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 1
-last_scanned: "2026-12-15T00:34:46Z"
+last_scanned: "2026-12-18T17:38:17Z"
 matrix_rooms: [https://matrix.to/#/#whatsmeow:maunium.net]
 ---
 

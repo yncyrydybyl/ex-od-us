@@ -10,7 +10,7 @@ updated: "2026-01-22T05:37:18Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#helix-community:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-17T04:41:52Z"
+last_scanned: "2026-12-18T17:38:17Z"
 ---
 
 Awesome list of resources for the Helix editor
