@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-12-17T12:23:55Z"
+last_scanned: "2026-12-18T11:59:50Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#serialport-rs:matrix.org]
 issues: [4482]

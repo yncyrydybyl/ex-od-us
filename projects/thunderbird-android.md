@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-12-16T23:46:20Z"
+last_scanned: "2026-12-18T11:59:50Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#tb-mobile-dev:mozilla.org, https://matrix.to/#/#tb-android:mozilla.org, https://matrix.to/#/#tb-android-dev:mozilla.org, https://matrix.to/#/#thunderbird-community:mozilla.org]
 issues: [4651]

@@ -10,7 +10,7 @@ updated: "2026-02-16T12:08:41Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#niochat:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-17T12:23:55Z"
+last_scanned: "2026-12-18T11:59:50Z"
 ---
 
 💬 Nio is an upcoming matrix client for iOS.

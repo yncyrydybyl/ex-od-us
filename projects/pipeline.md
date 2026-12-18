@@ -8,7 +8,7 @@ status: Active
 issues: [4237]
 updated: "2026-04-03T12:42:41Z"
 exodus_score: 1
-last_scanned: "2026-12-17T21:47:34Z"
+last_scanned: "2026-12-18T11:59:50Z"
 matrix_rooms: [https://matrix.to/#/#42wim:feneas.org]
 ---
 

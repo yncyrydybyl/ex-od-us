@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-17T04:41:52Z"
+last_scanned: "2026-12-18T11:59:50Z"
 issues: [6795]
 updated: "2026-04-03T21:06:02Z"
 matrix_rooms: [https://matrix.to/#/#theforeman:matrix.org, https://matrix.to/#/#theforeman-dev:matrix.org]

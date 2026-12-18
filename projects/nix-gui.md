@@ -9,7 +9,7 @@ issues: [6932]
 updated: "2022-09-01T16:39:57Z"
 matrix_rooms: [https://matrix.to/#/#nix-gui:nixos.org]
 exodus_score: 4
-last_scanned: "2026-12-16T23:46:20Z"
+last_scanned: "2026-12-18T11:59:50Z"
 ---
 
 Use NixOS Without Coding
