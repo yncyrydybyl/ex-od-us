@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#blinksy:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-19T11:30:29Z"
+last_scanned: "2026-12-19T20:54:11Z"
 ---
 
 Rust no-std, no-alloc LED control for spatial layouts 🟥🟩🟦

@@ -8,7 +8,7 @@ status: Active
 issues: [6499]
 updated: "2026-01-09T17:00:05Z"
 exodus_score: 2
-last_scanned: "2026-12-19T16:32:10Z"
+last_scanned: "2026-12-19T20:54:11Z"
 ---
 
 JavaScript client for HAFAS public transport APIs.

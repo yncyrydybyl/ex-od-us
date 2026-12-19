@@ -10,7 +10,7 @@ updated: "2026-01-27T21:09:45Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#impermanence:nixos.org]
 exodus_score: 4
-last_scanned: "2026-12-17T12:23:55Z"
+last_scanned: "2026-12-19T20:54:11Z"
 ---
 
 Modules to help you handle persistent state on systems with ephemeral root storage [maintainer=@talyz]

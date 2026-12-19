@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-19T16:32:10Z"
+last_scanned: "2026-12-19T20:54:11Z"
 issues: [4238]
 updated: "2026-04-06T07:19:11Z"
 matrix_rooms: [https://matrix.to/#/#42wim:feneas.org, https://matrix.to/#/#go-fed:feneas.org]

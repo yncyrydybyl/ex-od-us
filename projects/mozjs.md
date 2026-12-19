@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-13T11:44:22Z"
+last_scanned: "2026-12-19T20:54:11Z"
 issues: [6802]
 updated: "2026-04-06T14:33:49Z"
 matrix_rooms: [https://matrix.to/#/#pyyaml:yaml.io]
