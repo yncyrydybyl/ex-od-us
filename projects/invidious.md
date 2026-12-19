@@ -10,7 +10,7 @@ updated: "2026-03-10T09:00:00Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#invidious:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-18T21:36:34Z"
+last_scanned: "2026-12-19T03:54:21Z"
 ---
 
 Invidious is an alternative front-end to YouTube

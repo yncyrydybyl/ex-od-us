@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#below:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-18T21:36:34Z"
+last_scanned: "2026-12-19T03:54:21Z"
 ---
 
 A time traveling resource monitor for modern Linux systems

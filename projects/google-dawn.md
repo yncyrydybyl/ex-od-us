@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 2
-last_scanned: "2026-12-18T17:38:17Z"
+last_scanned: "2026-12-19T03:54:21Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#webgpu-dawn:matrix.org, https://matrix.to/#/#WebGPU:matrix.org]
 issues: [6442]

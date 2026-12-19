@@ -1,14 +1,15 @@
 ---
-name: "Un0Rick"
-description: "smallish ice40 / raspberrypi ultrasound hardware"
+name: Un0Rick
+description: smallish ice40 / raspberrypi ultrasound hardware
 repo: "https://github.com/kelu124/un0rick"
 platform: github
 categories: [Development]
-status: "Active"
+status: Active
 exodus_score: 1
-last_scanned: "2026-04-06T22:13:24Z"
+last_scanned: "2026-12-19T03:54:21Z"
 issues: [4033]
 updated: "2026-04-02T21:53:37Z"
+matrix_rooms: [https://matrix.to/#/#osii-ultrasound:matrix.org]
 ---
 
 smallish ice40 / raspberrypi ultrasound hardware
