@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-12-07T06:19:42Z"
+last_scanned: "2026-12-19T16:32:10Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#iot:mozilla.org]
 issues: [6329]

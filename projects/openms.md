@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-19T11:30:29Z"
+last_scanned: "2026-12-19T16:32:10Z"
 issues: [7190]
 updated: "2026-04-06T13:14:41Z"
 matrix_rooms: [https://matrix.to/#/#simd-everywhere_community:gitter.im]
