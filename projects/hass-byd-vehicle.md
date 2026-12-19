@@ -10,7 +10,7 @@ updated: "2026-03-29T19:51:45Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#hass-byd-vehicle:kaberg.me]
 exodus_score: 5
-last_scanned: "2026-12-19T03:54:21Z"
+last_scanned: "2026-12-19T11:30:29Z"
 ---
 
 Custom HASS integration for BYD vehicles.
