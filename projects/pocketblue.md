@@ -10,7 +10,7 @@ updated: "2026-04-05T21:26:06Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#mobility:fedoraproject.org, https://matrix.to/#/#mobility-sdm845:fedoraproject.org, https://matrix.to/#/#pocketblue:federated.nexus, https://matrix.to/#/#pocketblue-dev:federated.nexus]
 exodus_score: 5
-last_scanned: "2026-12-18T11:59:50Z"
+last_scanned: "2026-12-20T16:51:26Z"
 ---
 
 Fedora Atomic for mobile devices

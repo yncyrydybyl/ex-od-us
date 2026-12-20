@@ -10,7 +10,7 @@ updated: "2026-04-03T08:08:46Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#smoltcp:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-20T11:39:56Z"
+last_scanned: "2026-12-20T16:51:26Z"
 ---
 
 Awkernel: realtime operating system written in Rust

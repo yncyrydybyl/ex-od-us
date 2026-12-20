@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 3
-last_scanned: "2026-12-18T03:58:45Z"
+last_scanned: "2026-12-20T16:51:26Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#gridcoin:matrix.org]
 issues: [6473]

@@ -10,7 +10,7 @@ updated: "2026-04-01T15:34:34Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#oopt-gnpy:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-20T11:39:56Z"
+last_scanned: "2026-12-20T16:51:26Z"
 ---
 
 Optical Route Planning Library, Based on a Gaussian Noise Model

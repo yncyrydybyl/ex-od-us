@@ -10,7 +10,7 @@ updated: "2026-03-24T23:27:47Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#purescript:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-19T20:54:11Z"
+last_scanned: "2026-12-20T16:51:26Z"
 ---
 
 A strongly-typed language that compiles to JavaScript
