@@ -10,7 +10,7 @@ updated: "2025-12-24T10:14:25Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#immortalwrt:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-20T16:51:26Z"
+last_scanned: "2026-12-20T21:06:37Z"
 ---
 
 An Immortalwrt variant for mediatek mt798x routers.

@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 3
-last_scanned: "2026-12-20T11:39:56Z"
+last_scanned: "2026-12-20T21:06:37Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#orientdb-community:matrix.org]
 issues: [4160]

@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#managarr:matrix.org, https://matrix.to/#/#managarr-room:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-19T20:54:11Z"
+last_scanned: "2026-12-20T21:06:37Z"
 ---
 
 A TUI and CLI for managing *arr servers. Built with 🤎 in Rust

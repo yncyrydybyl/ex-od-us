@@ -10,7 +10,7 @@ updated: "2025-08-19T18:47:39Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#python-miio-chat:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-20T16:51:26Z"
+last_scanned: "2026-12-20T21:06:37Z"
 ---
 
 Python library & console tool for controlling Xiaomi smart appliances

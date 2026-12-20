@@ -11,7 +11,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#blendos:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-20T16:51:26Z"
+last_scanned: "2026-12-20T21:06:37Z"
 ---
 
 [READ-ONLY] A seamless blend of all Linux distributions.

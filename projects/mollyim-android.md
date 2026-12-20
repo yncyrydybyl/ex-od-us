@@ -10,7 +10,7 @@ updated: "2026-04-04T10:06:49Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#mollyim-space:matrix.org, https://matrix.to/#/#mollyim:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-17T12:23:55Z"
+last_scanned: "2026-12-20T21:06:37Z"
 ---
 
 Enhanced and security-focused fork of Signal.
