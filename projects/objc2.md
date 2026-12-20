@@ -10,7 +10,7 @@ updated: "2026-03-18T14:37:43Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#objc2:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-06T23:56:11Z"
+last_scanned: "2026-12-20T11:39:56Z"
 ---
 
 Bindings to Apple frameworks in Rust

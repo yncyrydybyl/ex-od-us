@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#smartcookieweb:matrix.org]
 exodus_score: 2
-last_scanned: "2026-11-29T15:04:25Z"
+last_scanned: "2026-12-20T11:39:56Z"
 ---
 
 SmartCookieWeb, redesigned using GeckoView

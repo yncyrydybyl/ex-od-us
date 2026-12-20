@@ -10,7 +10,7 @@ updated: "2026-04-04T14:59:36Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#rust-windowing:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-19T20:54:11Z"
+last_scanned: "2026-12-20T11:39:56Z"
 ---
 
 Window handling library in pure Rust
