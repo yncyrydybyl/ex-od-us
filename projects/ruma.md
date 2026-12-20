@@ -6,7 +6,7 @@ platform: github
 categories: [Messaging]
 status: Active
 exodus_score: 3
-last_scanned: "2026-12-18T17:38:17Z"
+last_scanned: "2026-12-20T03:42:20Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#ruma:matrix.org]
 issues: [4425]
