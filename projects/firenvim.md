@@ -8,7 +8,7 @@ status: Active
 issues: [3234]
 updated: "2026-03-27T07:00:58Z"
 exodus_score: 1
-last_scanned: "2026-12-21T04:00:03Z"
+last_scanned: "2026-12-21T14:15:55Z"
 matrix_rooms: [https://matrix.to/#/#firenvim:matrix.org]
 ---
 

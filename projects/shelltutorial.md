@@ -10,7 +10,7 @@ updated: "2023-08-21T05:34:41Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#ArchLinuxStudio:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-20T21:06:37Z"
+last_scanned: "2026-12-21T14:15:55Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

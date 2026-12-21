@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-12-21T04:00:03Z"
+last_scanned: "2026-12-21T14:15:55Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#proxmox-nixos:matrix.org]
 issues: [4295]
