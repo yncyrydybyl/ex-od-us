@@ -8,7 +8,7 @@ status: Active
 issues: [5546]
 updated: "2026-04-05T22:16:06Z"
 exodus_score: 1
-last_scanned: "2026-12-20T16:51:26Z"
+last_scanned: "2026-12-21T04:00:03Z"
 matrix_rooms: [https://matrix.to/#/#linwood:matrix.org]
 ---
 

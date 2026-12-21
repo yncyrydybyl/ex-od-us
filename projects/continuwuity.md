@@ -10,7 +10,7 @@ updated: "2026-04-06T02:09:35Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#space:continuwuity.org, https://matrix.to/#/#continuwuity:continuwuity.org]
 exodus_score: 8
-last_scanned: "2026-12-20T21:06:37Z"
+last_scanned: "2026-12-21T04:00:03Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

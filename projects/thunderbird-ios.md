@@ -10,7 +10,7 @@ updated: "2026-03-30T07:34:11Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#tb-ios:mozilla.org, https://matrix.to/#/#thunderbird-community:mozilla.org, https://matrix.to/#/#tb-mobile-dev:mozilla.org, https://matrix.to/#/#tb-mobile:mozilla.org]
 exodus_score: 5
-last_scanned: "2026-12-20T16:51:26Z"
+last_scanned: "2026-12-21T04:00:03Z"
 ---
 
 Thunderbird for iOS – Open Source Email App for iOS

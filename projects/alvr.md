@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#alvr:ckie.dev]
 exodus_score: 6
-last_scanned: "2026-12-18T11:59:50Z"
+last_scanned: "2026-12-21T04:00:03Z"
 ---
 
 Stream VR games from your PC to your headset via Wi-Fi

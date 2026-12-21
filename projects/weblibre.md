@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#weblibre:unredacted.org]
 exodus_score: 5
-last_scanned: "2026-12-20T16:51:26Z"
+last_scanned: "2026-12-21T04:00:03Z"
 ---
 
 Browse privately, search locally. Organize tabs, block tracking, and use Tor.
