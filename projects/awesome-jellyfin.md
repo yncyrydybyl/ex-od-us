@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#jellyfinorg:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-21T14:15:55Z"
+last_scanned: "2026-12-22T13:30:40Z"
 ---
 
 A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!

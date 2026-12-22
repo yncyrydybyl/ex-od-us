@@ -10,7 +10,7 @@ updated: "2026-04-03T18:21:06Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#leptos:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-21T14:15:55Z"
+last_scanned: "2026-12-22T13:30:40Z"
 ---
 
 Build fast web applications with Rust.
