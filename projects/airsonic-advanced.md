@@ -11,7 +11,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#airsonic:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-20T16:51:26Z"
+last_scanned: "2026-12-22T00:04:36Z"
 ---
 
 ## Stats

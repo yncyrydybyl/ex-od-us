@@ -9,7 +9,7 @@ issues: [6024]
 updated: "2025-10-31T04:32:22Z"
 verified: true
 verified_note: repo alive, room not checked
-last_scanned: "2026-12-06T15:16:17Z"
+last_scanned: "2026-12-22T00:04:36Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#whatsmeow:maunium.net]
 exodus_score: 4

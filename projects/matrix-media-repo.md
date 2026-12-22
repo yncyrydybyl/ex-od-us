@@ -6,7 +6,7 @@ platform: github
 categories: [Infrastructure, Matrix]
 status: Active
 exodus_score: 6
-last_scanned: "2026-12-21T04:00:03Z"
+last_scanned: "2026-12-22T00:04:36Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#media-repo:t2bot.io]
 issues: [6585]
