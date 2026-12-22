@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 1
-last_scanned: "2026-12-19T03:54:21Z"
+last_scanned: "2026-12-22T22:45:16Z"
 issues: [4033]
 updated: "2026-04-02T21:53:37Z"
 matrix_rooms: [https://matrix.to/#/#osii-ultrasound:matrix.org]

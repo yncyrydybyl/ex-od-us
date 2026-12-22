@@ -10,7 +10,7 @@ updated: "2026-02-18T09:56:38Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#mpd-mpris:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-21T14:15:55Z"
+last_scanned: "2026-12-22T22:45:16Z"
 ---
 
 An implementation of the MPRIS protocol for MPD.
