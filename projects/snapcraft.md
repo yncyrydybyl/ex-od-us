@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-12-19T16:32:10Z"
+last_scanned: "2026-12-23T04:50:34Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#snapcraft:ubuntu.com]
 issues: [4530]

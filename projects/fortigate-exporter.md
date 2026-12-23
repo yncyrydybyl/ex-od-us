@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-12-22T22:45:16Z"
+last_scanned: "2026-12-23T04:50:34Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#fortigate_exporter:matrix.org]
 issues: [6265]

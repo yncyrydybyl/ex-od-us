@@ -9,7 +9,7 @@ matrix_links: []
 matrix_rooms: [https://matrix.to/#/#irc:matrix.org, https://matrix.to/#/#irc:matrix.org.svg]
 issues: [9]
 updated: "2026-04-06T08:17:33Z"
-last_scanned: "2026-12-22T00:04:36Z"
+last_scanned: "2026-12-23T04:50:34Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 6
