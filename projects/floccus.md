@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-12-20T21:06:37Z"
+last_scanned: "2026-12-23T22:35:00Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#marcelklehr_floccus:gitter.im, https://matrix.to/#/#floccus:matrix.org]
 issues: [6233]

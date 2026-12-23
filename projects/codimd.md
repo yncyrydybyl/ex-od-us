@@ -10,7 +10,7 @@ updated: "2025-10-02T02:51:07Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#hackmdio_hackmd:gitter.im]
 exodus_score: 3
-last_scanned: "2026-12-23T13:07:29Z"
+last_scanned: "2026-12-23T22:35:00Z"
 ---
 
 CodiMD - Realtime collaborative markdown notes on all platforms.

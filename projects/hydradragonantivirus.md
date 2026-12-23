@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-16T23:46:20Z"
+last_scanned: "2026-12-23T22:35:00Z"
 issues: [6577]
 updated: "2026-04-05T17:02:57Z"
 matrix_rooms: [https://matrix.to/#/#hyperdbg-discussion:matrix.org]

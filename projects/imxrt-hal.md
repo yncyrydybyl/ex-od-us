@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 2
-last_scanned: "2026-12-15T00:34:46Z"
+last_scanned: "2026-12-23T22:35:00Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#imxrt-rs:matrix.org]
 issues: [6629]

@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#composefs:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-22T22:45:16Z"
+last_scanned: "2026-12-23T22:35:00Z"
 ---
 
 The reliability of disk images, the flexibility of files

@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-12-22T00:04:36Z"
+last_scanned: "2026-12-23T22:35:00Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#firefox-gnome-theme:matrix.org]
 issues: [4653]

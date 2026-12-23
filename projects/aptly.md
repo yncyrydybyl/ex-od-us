@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#aptly:gitter.im]
 exodus_score: 3
-last_scanned: "2026-12-20T21:06:37Z"
+last_scanned: "2026-12-23T22:35:00Z"
 ---
 
 aptly - Debian repository management tool

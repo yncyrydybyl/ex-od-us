@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#ess-community:element.io]
 exodus_score: 7
-last_scanned: "2026-12-20T16:51:26Z"
+last_scanned: "2026-12-23T22:35:00Z"
 ---
 
 Element Server Suite Community Edition
