@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-12-18T17:38:17Z"
+last_scanned: "2026-12-23T13:07:29Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#nixos-hardware:nixos.org]
 issues: [6966]

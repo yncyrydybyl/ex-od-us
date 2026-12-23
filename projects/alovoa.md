@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#alovoa_love:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-22T13:30:40Z"
+last_scanned: "2026-12-23T13:07:29Z"
 ---
 
 Free and open-source dating platform that respects your privacy
