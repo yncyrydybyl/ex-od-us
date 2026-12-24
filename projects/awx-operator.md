@@ -10,9 +10,9 @@ updated: "2026-03-24T20:03:44Z"
 verified: true
 verified_note: repo alive, room not checked
 matrix_links: []
-matrix_rooms: [https://matrix.to/#/#awx:ansible.com, https://matrix.to/#/#docs:ansible.im]
+matrix_rooms: [https://matrix.to/#/#awx:ansible.com]
 exodus_score: 5
-last_scanned: "2026-12-20T21:06:37Z"
+last_scanned: "2026-12-24T13:16:17Z"
 ---
 
 An Ansible AWX operator for Kubernetes built with Operator SDK and Ansible. 🤖

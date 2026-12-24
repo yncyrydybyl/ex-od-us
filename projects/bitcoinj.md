@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#bitcoinj-users:matrix.org]
 exodus_score: 5
-last_scanned: "2026-12-22T22:45:16Z"
+last_scanned: "2026-12-24T13:16:17Z"
 ---
 
 A library for working with Bitcoin

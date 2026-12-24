@@ -10,7 +10,7 @@ updated: "2026-03-30T06:51:47Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#theapplebasement:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-22T22:45:16Z"
+last_scanned: "2026-12-24T13:16:17Z"
 ---
 
 Documentation for HoolockLinux

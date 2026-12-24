@@ -10,7 +10,7 @@ updated: "2025-07-25T10:27:17Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#nvim-dbee:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-20T21:06:37Z"
+last_scanned: "2026-12-24T13:16:17Z"
 ---
 
 Interactive database client for neovim

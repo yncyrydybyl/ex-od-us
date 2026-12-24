@@ -10,7 +10,7 @@ updated: "2025-10-15T23:04:26Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#ega:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-22T22:45:16Z"
+last_scanned: "2026-12-24T13:16:17Z"
 ---
 
 amateur translation project of Grothendieck's EGA.
