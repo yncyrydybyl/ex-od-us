@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 6
-last_scanned: "2026-12-22T00:04:36Z"
+last_scanned: "2026-12-24T22:30:16Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#public-general:osrd.fr]
 issues: [4171]

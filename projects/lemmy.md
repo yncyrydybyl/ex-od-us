@@ -6,7 +6,7 @@ platform: github
 categories: [Messaging]
 status: Active
 exodus_score: 2
-last_scanned: "2026-12-24T13:16:17Z"
+last_scanned: "2026-12-24T22:30:16Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#lemmy-space:matrix.org, https://matrix.to/#/#lemmy:matrix.org, https://matrix.to/#/#lemmydev:matrix.org]
 issues: [6874]

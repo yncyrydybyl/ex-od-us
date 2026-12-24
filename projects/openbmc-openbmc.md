@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-23T13:07:29Z"
+last_scanned: "2026-12-24T22:30:16Z"
 issues: [6594]
 updated: "2026-04-03T22:00:03Z"
 matrix_rooms: [https://matrix.to/#/#meta-raspberrypi:matrix.org]

@@ -10,7 +10,7 @@ updated: "2026-04-05T23:19:45Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#overte:overte.org, https://matrix.to/#/#overte_general:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-24T04:55:40Z"
+last_scanned: "2026-12-24T22:30:16Z"
 ---
 
 Overte open source virtual worlds platform.

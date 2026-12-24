@@ -8,7 +8,7 @@ status: Active
 issues: [4602]
 updated: "2024-08-05T13:09:26Z"
 exodus_score: 1
-last_scanned: "2026-12-23T22:35:00Z"
+last_scanned: "2026-12-24T22:30:16Z"
 matrix_rooms: [https://matrix.to/#/#syphon:matrix.org]
 ---
 

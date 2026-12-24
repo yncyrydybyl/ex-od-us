@@ -10,7 +10,7 @@ updated: "2026-01-29T00:39:14Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 2
-last_scanned: "2026-12-22T13:30:40Z"
+last_scanned: "2026-12-24T22:30:16Z"
 ---
 
 A GTK3 hierarchical markdown notetaking application with tablet support.

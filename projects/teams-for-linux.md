@@ -10,7 +10,7 @@ updated: "2026-04-06T14:53:19Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#teams-for-linux-space:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-24T13:16:17Z"
+last_scanned: "2026-12-24T22:30:16Z"
 ---
 
 Unofficial Microsoft Teams for Linux client

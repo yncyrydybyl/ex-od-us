@@ -10,7 +10,7 @@ updated: "2025-12-15T03:07:18Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#tree-sitter-chat:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-24T13:16:17Z"
+last_scanned: "2026-12-24T22:30:16Z"
 ---
 
 Java grammar for tree-sitter

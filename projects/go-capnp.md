@@ -10,7 +10,7 @@ updated: "2025-10-25T23:54:54Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#go-capnp:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-24T04:55:40Z"
+last_scanned: "2026-12-24T22:30:16Z"
 verified: true
 verified_note: repo alive, room not checked
 ---
