@@ -10,7 +10,7 @@ updated: "2026-02-24T21:50:57Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#winit:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-22T22:45:16Z"
+last_scanned: "2026-12-24T04:55:40Z"
 ---
 
 A low-level library for OpenGL context creation

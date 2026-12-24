@@ -10,7 +10,7 @@ updated: "2026-04-02T15:00:29Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#dendrite-dev:matrix.org.svg, https://matrix.to/#/#dendrite:matrix.org, https://matrix.to/#/#dendrite-dev:matrix.org, https://matrix.to/#/#dendrite:matrix.org.svg]
 exodus_score: 5
-last_scanned: "2026-12-23T04:50:34Z"
+last_scanned: "2026-12-24T04:55:40Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

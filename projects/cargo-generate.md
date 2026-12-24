@@ -10,7 +10,7 @@ updated: "2026-04-01T20:29:45Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#cargo-generate:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-23T22:35:00Z"
+last_scanned: "2026-12-24T04:55:40Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

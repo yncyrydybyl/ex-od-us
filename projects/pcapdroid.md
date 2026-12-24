@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#pcapdroid:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-23T22:35:00Z"
+last_scanned: "2026-12-24T04:55:40Z"
 ---
 
 No-root network monitor, firewall and PCAP dumper for Android

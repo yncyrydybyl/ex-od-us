@@ -10,7 +10,7 @@ updated: "2026-02-28T14:45:54Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#nix:nixos.org]
 exodus_score: 4
-last_scanned: "2026-12-20T11:39:56Z"
+last_scanned: "2026-12-24T04:55:40Z"
 ---
 
 📱 (rebooting... please wait...)

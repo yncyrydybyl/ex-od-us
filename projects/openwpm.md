@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 6
-last_scanned: "2026-12-23T22:35:00Z"
+last_scanned: "2026-12-24T04:55:40Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#OpenWPM:mozilla.org]
 issues: [7199]

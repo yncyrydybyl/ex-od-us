@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#vcflib:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-19T20:54:11Z"
+last_scanned: "2026-12-24T04:55:40Z"
 ---
 
 Bayesian haplotype-based genetic polymorphism discovery and genotyping.

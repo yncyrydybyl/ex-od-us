@@ -10,7 +10,7 @@ updated: "2025-11-03T04:09:34Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#rp-rs:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-22T22:45:16Z"
+last_scanned: "2026-12-24T04:55:40Z"
 ---
 
 A basic rp2040-hal project with blinky and rtt logging example code. With this you can quickly get started on a new rp2040 project
