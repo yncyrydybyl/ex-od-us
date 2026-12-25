@@ -8,9 +8,9 @@ status: Active
 issues: [6186]
 updated: "2026-04-06T16:20:48Z"
 matrix_links: []
-matrix_rooms: [https://matrix.to/#/#naga:matrix.org, https://matrix.to/#/#ron-rs:matrix.org, https://matrix.to/#/#ron-rs:matrix.org.svg, https://matrix.to/#/#aio-libs:matrix.org, https://matrix.to/#/#rust-url:mozilla.org, https://matrix.to/#/#aio-libs-space:matrix.org, https://matrix.to/#/#simd-everywhere_community:gitter.im]
+matrix_rooms: [https://matrix.to/#/#aio-libs:matrix.org, https://matrix.to/#/#aio-libs-space:matrix.org, https://matrix.to/#/#ron-rs:matrix.org.svg, https://matrix.to/#/#ron-rs:matrix.org]
 exodus_score: 6
-last_scanned: "2026-12-25T13:05:02Z"
+last_scanned: "2026-12-25T22:29:44Z"
 ---
 
 The official repository of Mozilla's Firefox web browser.

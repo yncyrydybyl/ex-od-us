@@ -10,7 +10,7 @@ updated: "2026-03-24T21:32:20Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#WebGPU:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-24T22:30:16Z"
+last_scanned: "2026-12-25T22:29:44Z"
 ---
 
 Where the GPU for the Web work happens!

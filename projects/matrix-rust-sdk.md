@@ -10,7 +10,7 @@ updated: "2026-04-06T14:37:00Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#matrix-rust-sdk:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-25T13:05:02Z"
+last_scanned: "2026-12-25T22:29:44Z"
 ---
 
 Matrix Client-Server SDK for Rust

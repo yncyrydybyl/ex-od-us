@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#esp32-open-mac:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-25T04:41:58Z"
+last_scanned: "2026-12-25T22:29:44Z"
 ---
 
 Reverse engineered wifi driver for the ESP32

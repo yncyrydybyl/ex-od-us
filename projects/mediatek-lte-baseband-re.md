@@ -10,7 +10,7 @@ updated: "2024-10-30T03:04:15Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#lowlevel:postmarketos.org]
 exodus_score: 5
-last_scanned: "2026-12-24T04:55:40Z"
+last_scanned: "2026-12-25T22:29:44Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

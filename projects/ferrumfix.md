@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#ferrum-fix:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-24T13:16:17Z"
+last_scanned: "2026-12-25T22:29:44Z"
 ---
 
 Financial Information eXchange protocol implemented in Rust
