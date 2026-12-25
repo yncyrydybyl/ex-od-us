@@ -10,7 +10,7 @@ updated: "2026-04-06T14:06:19Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#fittrackee:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-20T21:06:37Z"
+last_scanned: "2026-12-25T04:41:58Z"
 ---
 
 Self-hosted outdoor activity tracker :bicyclist:

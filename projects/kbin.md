@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#kbin-space:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-24T04:55:40Z"
+last_scanned: "2026-12-25T04:41:58Z"
 ---
 
 A reddit-like content aggregator and micro-blogging platform for the fediverse.

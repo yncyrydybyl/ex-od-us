@@ -8,9 +8,9 @@ status: Active
 issues: [41]
 updated: "2026-04-06T01:31:11Z"
 matrix_links: []
-matrix_rooms: [https://matrix.to/#/#webrtc:matrix.org]
+matrix_rooms: [https://matrix.to/#/#translators:element.io, https://matrix.to/#/#webrtc:matrix.org]
 exodus_score: 8
-last_scanned: "2026-12-24T22:30:16Z"
+last_scanned: "2026-12-25T04:41:58Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#relm:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-24T22:30:16Z"
+last_scanned: "2026-12-25T04:41:58Z"
 ---
 
 Idiomatic, GTK+-based, GUI library, inspired by Elm, written in Rust
