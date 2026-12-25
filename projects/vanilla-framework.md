@@ -10,7 +10,7 @@ updated: "2026-04-04T13:11:18Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#vanilla:ubuntu.com]
 exodus_score: 6
-last_scanned: "2026-12-23T22:35:00Z"
+last_scanned: "2026-12-25T13:05:02Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

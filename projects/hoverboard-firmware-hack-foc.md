@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#hooover:brunner.ninja]
 exodus_score: 4
-last_scanned: "2026-12-23T22:35:00Z"
+last_scanned: "2026-12-25T13:05:02Z"
 ---
 
 With Field Oriented Control (FOC)

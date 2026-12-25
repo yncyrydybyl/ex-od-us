@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 2
-last_scanned: "2026-12-24T22:30:16Z"
+last_scanned: "2026-12-25T13:05:02Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#rnote-dev:matrix.org, https://matrix.to/#/#rnote:matrix.org]
 issues: [4395]
