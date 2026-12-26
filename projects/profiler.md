@@ -10,7 +10,7 @@ updated: "2026-04-03T08:26:30Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 2
-last_scanned: "2026-12-26T12:27:40Z"
+last_scanned: "2026-12-26T21:24:40Z"
 matrix_rooms: [https://matrix.to/#/#profiler:mozilla.org]
 ---
 

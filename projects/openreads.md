@@ -10,7 +10,7 @@ updated: "2026-03-30T22:09:59Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#openreads:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-25T22:29:44Z"
+last_scanned: "2026-12-26T21:24:40Z"
 ---
 
 A mobile books tracker written in Flutter that respects your privacy.

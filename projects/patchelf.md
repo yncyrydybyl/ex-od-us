@@ -10,7 +10,7 @@ updated: "2025-12-15T01:02:35Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#patchelf:nixos.org]
 exodus_score: 4
-last_scanned: "2026-12-25T04:41:58Z"
+last_scanned: "2026-12-26T21:24:40Z"
 ---
 
 A small utility to modify the dynamic linker and RPATH of ELF executables
