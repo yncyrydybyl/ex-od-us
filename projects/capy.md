@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#capy-ui:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-23T04:50:34Z"
+last_scanned: "2026-12-26T12:27:40Z"
 ---
 
 💻Build one codebase and get native UI on Windows, Linux and Web

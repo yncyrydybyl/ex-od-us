@@ -10,7 +10,7 @@ updated: "2025-04-08T19:40:59Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#plume-blog:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-21T04:00:03Z"
+last_scanned: "2026-12-26T12:27:40Z"
 ---
 
 Federated blogging application, thanks to ActivityPub (now on https://git.joinplu.me/ — this is just a mirror)

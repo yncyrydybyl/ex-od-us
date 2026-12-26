@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#flaskbb:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-24T22:30:16Z"
+last_scanned: "2026-12-26T12:27:40Z"
 ---
 
 A classic Forum Software in Python using Flask.
