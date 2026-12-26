@@ -10,7 +10,7 @@ updated: "2026-02-24T20:20:40Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#rust-embedded:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-25T13:05:02Z"
+last_scanned: "2026-12-26T04:39:03Z"
 ---
 
 Coordination repository of the embedded devices Working Group

@@ -6,10 +6,10 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-25T22:29:44Z"
+last_scanned: "2026-12-26T04:39:03Z"
 issues: [4289]
 updated: "2026-03-30T10:35:52Z"
-matrix_rooms: [https://matrix.to/#/#pyyaml:yaml.io, https://matrix.to/#/#aio-libs:matrix.org, https://matrix.to/#/#aio-libs-space:matrix.org, https://matrix.to/#/#simd-everywhere_community:gitter.im]
+matrix_rooms: [https://matrix.to/#/#aio-libs:matrix.org, https://matrix.to/#/#ron-rs:matrix.org, https://matrix.to/#/#aio-libs-space:matrix.org, https://matrix.to/#/#ron-rs:matrix.org.svg]
 ---
 
 A web browser with dynamic data-flow tracking enabled in the Javascript engine and DOM, based on Mozilla Firefox (https://github.com/mozilla-firefox/firefox). It can be used to identify insecure data flows or data privacy leaks in client-side web applications.
