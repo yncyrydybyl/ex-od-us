@@ -8,7 +8,7 @@ status: Active
 issues: [4865]
 updated: "2026-04-06T02:19:16Z"
 exodus_score: 1
-last_scanned: "2026-12-24T22:30:16Z"
+last_scanned: "2026-12-27T12:42:00Z"
 ---
 
 Make Zotero effective for us LaTeX holdouts
