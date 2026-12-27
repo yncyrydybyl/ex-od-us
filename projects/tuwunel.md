@@ -10,7 +10,7 @@ updated: "2026-04-06T08:05:42Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#tuwunel:tuwunel.love.svg, https://matrix.to/#/#tuwunel:tuwunel.love]
 exodus_score: 5
-last_scanned: "2026-12-27T12:42:00Z"
+last_scanned: "2026-12-27T21:54:09Z"
 ---
 
 Official successor to conduwuit
