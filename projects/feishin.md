@@ -8,7 +8,7 @@ status: Active
 issues: [6159]
 updated: "2026-04-06T06:24:01Z"
 exodus_score: 1
-last_scanned: "2026-12-26T21:24:40Z"
+last_scanned: "2026-12-27T04:23:14Z"
 matrix_rooms: [https://matrix.to/#/#sonixd:matrix.org]
 ---
 

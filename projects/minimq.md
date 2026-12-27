@@ -10,7 +10,7 @@ updated: "2025-01-27T11:09:30Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#quartiq:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-26T21:24:40Z"
+last_scanned: "2026-12-27T04:23:14Z"
 ---
 
 Minimal no_std MQTT v5.0 client implementation
