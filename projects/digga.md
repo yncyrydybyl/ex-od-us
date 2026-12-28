@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#devos:matrix.org, https://matrix.to/#/#devos:nixos.org]
 exodus_score: 6
-last_scanned: "2026-12-27T12:42:00Z"
+last_scanned: "2026-12-28T04:51:06Z"
 ---
 
 A flake utility library to craft shell-, home-, and hosts- environments. 

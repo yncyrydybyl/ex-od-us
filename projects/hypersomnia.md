@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-12-25T22:29:44Z"
+last_scanned: "2026-12-28T04:51:06Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#FOSSGralnia.gamedev:noevil.pl]
 issues: [6584]
