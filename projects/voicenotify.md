@@ -10,7 +10,7 @@ updated: "2026-01-28T05:16:52Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#voicenotify:p51.me]
 exodus_score: 5
-last_scanned: "2026-12-27T04:23:14Z"
+last_scanned: "2026-12-28T15:37:25Z"
 ---
 
 Android app that speaks notifications

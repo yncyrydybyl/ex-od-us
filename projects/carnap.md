@@ -10,7 +10,7 @@ updated: "2024-12-15T21:37:52Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 1
-last_scanned: "2026-12-27T21:54:09Z"
+last_scanned: "2026-12-28T15:37:25Z"
 ---
 
 A formal logic framework that runs in the browser

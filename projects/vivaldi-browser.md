@@ -6,10 +6,10 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-25T22:29:44Z"
+last_scanned: "2026-12-28T15:37:25Z"
 issues: [4774]
 updated: "2025-12-01T21:20:51Z"
-matrix_rooms: [https://matrix.to/#/#WebGPU:matrix.org, https://matrix.to/#/#boa:matrix.org, https://matrix.to/#/#webgpu-dawn:matrix.org]
+matrix_rooms: [https://matrix.to/#/#bincode:matrix.org]
 ---
 
 Source code for the Vivali browser, taken from
