@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 6
-last_scanned: "2026-12-26T21:24:40Z"
+last_scanned: "2026-12-29T14:35:04Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#plaintextaccounting:libera.chat]
 issues: [6865]

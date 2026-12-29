@@ -9,9 +9,9 @@ issues: [5595]
 updated: "2026-04-06T14:30:43Z"
 verified: true
 verified_note: repo alive, room not checked
-last_scanned: "2026-12-29T01:30:24Z"
+last_scanned: "2026-12-29T14:35:04Z"
 matrix_links: []
-matrix_rooms: [https://matrix.to/#/#boa:matrix.org, https://matrix.to/#/#bincode:matrix.org]
+matrix_rooms: [https://matrix.to/#/#bincode:matrix.org]
 exodus_score: 3
 ---
 

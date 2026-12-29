@@ -10,7 +10,7 @@ updated: "2025-10-08T16:42:10Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#bspwm:matrix.org]
 exodus_score: 5
-last_scanned: "2026-12-28T15:37:25Z"
+last_scanned: "2026-12-29T14:35:04Z"
 verified: true
 verified_note: repo alive, room not checked
 ---

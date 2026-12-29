@@ -6,7 +6,7 @@ platform: github
 categories: [Matrix]
 status: Active
 exodus_score: 2
-last_scanned: "2026-12-28T15:37:25Z"
+last_scanned: "2026-12-29T14:35:04Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#fluffy-space:matrix.org]
 issues: [6247]
