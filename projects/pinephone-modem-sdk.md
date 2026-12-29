@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-27T21:54:09Z"
+last_scanned: "2026-12-29T23:06:26Z"
 issues: [4229]
 updated: "2024-11-20T05:15:01Z"
 matrix_rooms: [https://matrix.to/#/#pinephone_modem_sdk-issue-9:matrix.org]

@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#organice:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-29T01:30:24Z"
+last_scanned: "2026-12-29T23:06:26Z"
 ---
 
 An implementation of Org mode without the dependency of Emacs - built for mobile and desktop browsers

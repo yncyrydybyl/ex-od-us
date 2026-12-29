@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#pykeepass:matrix.org.svg]
 exodus_score: 4
-last_scanned: "2026-12-29T01:30:24Z"
+last_scanned: "2026-12-29T23:06:26Z"
 ---
 
 A secure hole for your passwords (KeePass CLI)

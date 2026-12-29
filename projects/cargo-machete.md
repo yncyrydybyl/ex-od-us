@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#cargo-machete:delire.party]
 exodus_score: 6
-last_scanned: "2026-12-29T01:30:24Z"
+last_scanned: "2026-12-29T23:06:26Z"
 ---
 
 Remove unused Rust dependencies with this one weird trick!

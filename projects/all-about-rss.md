@@ -10,7 +10,7 @@ updated: "2026-03-15T08:36:37Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 1
-last_scanned: "2026-12-29T14:35:04Z"
+last_scanned: "2026-12-29T23:06:26Z"
 ---
 
 A list of RSS related stuff: tools, services, communities and tutorials, etc.
