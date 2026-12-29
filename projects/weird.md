@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-12-25T04:41:58Z"
+last_scanned: "2026-12-29T01:30:24Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#muni-town:commune.sh]
 issues: [4056]

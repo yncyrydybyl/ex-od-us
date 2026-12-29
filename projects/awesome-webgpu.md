@@ -10,7 +10,7 @@ updated: "2026-01-21T09:09:35Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#WebGPU:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-27T12:42:00Z"
+last_scanned: "2026-12-29T01:30:24Z"
 ---
 
 😎 Curated list of awesome things around WebGPU ecosystem. 

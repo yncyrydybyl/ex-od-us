@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-12-27T04:23:14Z"
+last_scanned: "2026-12-29T01:30:24Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#libreddit:kde.org]
 issues: [6898]

@@ -10,7 +10,7 @@ updated: "2026-04-06T17:02:45Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#secure-boot:nixos.org]
 exodus_score: 5
-last_scanned: "2026-12-27T21:54:09Z"
+last_scanned: "2026-12-29T01:30:24Z"
 ---
 
 Secure Boot for NixOS [maintainers=@blitz @raitobezarius @nikstur]
