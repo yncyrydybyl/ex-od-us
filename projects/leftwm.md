@@ -10,7 +10,7 @@ updated: "2026-02-28T10:53:07Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#leftwm-announcements:matrix.org, https://matrix.to/#/#leftwm-general:matrix.org, https://matrix.to/#/#leftwm-support:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-28T15:37:25Z"
+last_scanned: "2026-12-30T13:41:44Z"
 ---
 
 A tiling window manager for Adventurers

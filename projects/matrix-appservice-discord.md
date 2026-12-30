@@ -10,7 +10,7 @@ updated: "2024-07-23T22:00:33Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#discord:half-shot.uk, https://matrix.to/#/#discord:half-shot.uk.svg]
 exodus_score: 5
-last_scanned: "2026-12-30T04:58:59Z"
+last_scanned: "2026-12-30T13:41:44Z"
 ---
 
 A bridge between Matrix and Discord.

@@ -10,7 +10,7 @@ updated: "2026-04-06T00:21:00Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#go-capnp:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-30T04:58:59Z"
+last_scanned: "2026-12-30T13:41:44Z"
 ---
 
 Open Container Initiative-based implementation of Kubernetes Container Runtime Interface
