@@ -6,10 +6,10 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-29T23:06:26Z"
+last_scanned: "2026-12-30T04:58:59Z"
 issues: [3907]
 updated: "2026-04-06T09:26:23Z"
-matrix_rooms: [https://matrix.to/#/#rust-url:mozilla.org, https://matrix.to/#/#ron-rs:matrix.org.svg, https://matrix.to/#/#ron-rs:matrix.org, https://matrix.to/#/#maildev:mozilla.org, https://matrix.to/#/#naga:matrix.org, https://matrix.to/#/#uniffi:mozilla.org]
+matrix_rooms: [https://matrix.to/#/#ron-rs:matrix.org, https://matrix.to/#/#ron-rs:matrix.org.svg]
 ---
 
 EXPERIMENTAL - copy of comm-central for forking on github

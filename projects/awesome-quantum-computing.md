@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#quantum_inferiority:chat.weho.st]
 exodus_score: 4
-last_scanned: "2026-12-28T04:51:06Z"
+last_scanned: "2026-12-30T04:58:59Z"
 ---
 
 A curated list of awesome quantum computing learning and developing resources.

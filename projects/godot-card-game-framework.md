@@ -10,7 +10,7 @@ updated: "2025-05-20T11:42:56Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 1
-last_scanned: "2026-12-29T23:06:26Z"
+last_scanned: "2026-12-30T04:58:59Z"
 ---
 
 A framework which comes with prepared scenes and classes to kickstart your card game, as well as a powerful scripting engine to use to provide full rules enforcement.

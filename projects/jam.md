@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-12-24T22:30:16Z"
+last_scanned: "2026-12-30T04:58:59Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#jam:bitcoin.kyoto]
 issues: [6699]

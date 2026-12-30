@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 3
-last_scanned: "2026-12-28T15:37:25Z"
+last_scanned: "2026-12-30T04:58:59Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#neovim-atmachine:matrix.org]
 issues: [3759]

@@ -13,7 +13,7 @@ matrix_links: []
 matrix_rooms:
   - "https://matrix.to/#/#CommunitySolidServer_community:gitter.im"
 exodus_score: 3
-last_scanned: "2026-12-17T04:41:52Z"
+last_scanned: "2026-12-30T04:58:59Z"
 ---
 
 An open and modular implementation of the Solid specifications

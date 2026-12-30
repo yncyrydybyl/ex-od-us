@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#forgefed:libera.chat]
 exodus_score: 5
-last_scanned: "2026-12-28T15:37:25Z"
+last_scanned: "2026-12-30T04:58:59Z"
 ---
 
 ForgeFed - Federation Protocol for Forge Services
