@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 2
-last_scanned: "2026-12-23T13:07:29Z"
+last_scanned: "2026-12-30T23:17:06Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#quinn:matrix.org]
 issues: [4343]

@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 5
-last_scanned: "2026-12-30T13:41:44Z"
+last_scanned: "2026-12-30T23:17:06Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#lightspark:b0nk.xyz]
 issues: [6925]

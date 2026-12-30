@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#dynaconf:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-30T04:58:59Z"
+last_scanned: "2026-12-30T23:17:06Z"
 ---
 
 Configuration Management for Python ⚙

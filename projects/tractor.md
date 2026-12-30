@@ -8,7 +8,7 @@ status: Active
 issues: [4006]
 updated: "2026-04-05T17:43:10Z"
 exodus_score: 2
-last_scanned: "2026-12-29T01:30:24Z"
+last_scanned: "2026-12-30T23:17:06Z"
 ---
 
 distributed structured concurrency
