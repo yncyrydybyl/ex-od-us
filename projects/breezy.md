@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#breezy:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-29T14:35:04Z"
+last_scanned: "2026-12-31T13:54:59Z"
 ---
 
 A Distributed Version Control System with a Friendly UI

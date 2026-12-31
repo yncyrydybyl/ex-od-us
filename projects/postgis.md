@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 7
-last_scanned: "2026-12-31T05:02:13Z"
+last_scanned: "2026-12-31T13:54:59Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#postgis:osgeo.org]
 issues: [4268]

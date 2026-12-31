@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#element-themes:raim.ist]
 exodus_score: 6
-last_scanned: "2026-12-25T22:29:44Z"
+last_scanned: "2026-12-31T13:54:59Z"
 ---
 
 A place to share themes for Element. PRs with new themes are welcome!

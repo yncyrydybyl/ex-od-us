@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#nuclide:matrix.org]
 exodus_score: 5
-last_scanned: "2026-12-29T23:06:26Z"
+last_scanned: "2026-12-31T13:54:59Z"
 ---
 
 Clean-room reimplementation of Half-Life: Deathmatch and Half-Life (Experimental) in QuakeC.

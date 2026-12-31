@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 3
-last_scanned: "2026-12-30T23:17:06Z"
+last_scanned: "2026-12-31T13:54:59Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#orogene:matrix.org]
 issues: [4162]

@@ -6,7 +6,7 @@ platform: github
 categories: [Matrix]
 status: Active
 exodus_score: 7
-last_scanned: "2026-12-29T23:06:26Z"
+last_scanned: "2026-12-31T13:54:59Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#go:maunium.net]
 issues: [6429]

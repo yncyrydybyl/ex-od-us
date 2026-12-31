@@ -10,8 +10,8 @@ updated: "2026-03-30T00:14:17Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 2
-last_scanned: "2026-12-31T05:02:13Z"
-matrix_rooms: [https://matrix.to/#/#fedify:matrix.org]
+last_scanned: "2026-12-31T13:54:59Z"
+matrix_rooms: [https://matrix.to/#/#hollo-users:matrix.org, https://matrix.to/#/#fedify:matrix.org]
 ---
 
 Federated single-user microblogging software
