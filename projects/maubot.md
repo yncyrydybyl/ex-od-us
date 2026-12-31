@@ -10,7 +10,7 @@ updated: "2026-02-14T19:36:12Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#maubot:maunium.net]
 exodus_score: 4
-last_scanned: "2026-12-29T14:35:04Z"
+last_scanned: "2026-12-31T23:10:43Z"
 ---
 
 A plugin-based Matrix bot system.

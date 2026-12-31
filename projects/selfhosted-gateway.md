@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 6
-last_scanned: "2026-12-31T05:02:13Z"
+last_scanned: "2026-12-31T23:10:43Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#fractal:ether.ai]
 issues: [3944]

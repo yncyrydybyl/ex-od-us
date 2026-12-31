@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#warehouse-development:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-30T04:58:59Z"
+last_scanned: "2026-12-31T23:10:43Z"
 ---
 
 A versatile toolbox for viewing flatpak info, managing user data, and batch managing installed flatpaks

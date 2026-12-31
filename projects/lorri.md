@@ -10,7 +10,7 @@ updated: "2025-04-19T22:07:58Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#lorri:libera.chat]
 exodus_score: 4
-last_scanned: "2026-12-30T13:41:44Z"
+last_scanned: "2026-12-31T23:10:43Z"
 ---
 
 Your project’s nix-env [maintainer=@Profpatsch,@nyarly]

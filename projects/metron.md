@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 3
-last_scanned: "2026-12-31T13:54:59Z"
+last_scanned: "2026-12-31T23:10:43Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#metron-devel:matrix.org, https://matrix.to/#/#metron-general:matrix.org]
 issues: [3695]

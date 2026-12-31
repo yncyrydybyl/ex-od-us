@@ -10,7 +10,7 @@ updated: "2025-06-15T10:56:32Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#workspacer-community:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-31T13:54:59Z"
+last_scanned: "2026-12-31T23:10:43Z"
 ---
 
 a tiling window manager for Windows
