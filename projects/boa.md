@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#boa:matrix.org]
 exodus_score: 4
-last_scanned: "2026-12-30T13:41:44Z"
+last_scanned: "2026-12-31T05:02:13Z"
 ---
 
 Boa is an embeddable Javascript engine written in Rust.
