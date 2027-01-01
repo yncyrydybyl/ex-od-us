@@ -10,7 +10,7 @@ updated: "2026-04-04T14:51:37Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#litestar:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-31T05:02:13Z"
+last_scanned: "2027-01-01T05:26:02Z"
 ---
 
 Light, flexible and extensible ASGI framework | Built to scale

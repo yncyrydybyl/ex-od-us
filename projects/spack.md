@@ -10,7 +10,7 @@ updated: "2026-04-06T13:01:21Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#spack-space:matrix.org]
 exodus_score: 3
-last_scanned: "2026-12-31T23:10:43Z"
+last_scanned: "2027-01-01T05:26:02Z"
 ---
 
 A flexible package manager that supports multiple versions, configurations, platforms, and compilers.
