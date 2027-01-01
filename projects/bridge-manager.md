@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#self-hosting:beeper.com]
 exodus_score: 7
-last_scanned: "2027-01-01T05:26:02Z"
+last_scanned: "2027-01-01T14:31:25Z"
 ---
 
 A tool for running self-hosted bridges with the Beeper Matrix server.

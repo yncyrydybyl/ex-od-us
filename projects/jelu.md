@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#jelu:matrix.org]
 exodus_score: 3
-last_scanned: "2027-01-01T05:26:02Z"
+last_scanned: "2027-01-01T14:31:25Z"
 ---
 
 Self hosted read and to-read list book tracker

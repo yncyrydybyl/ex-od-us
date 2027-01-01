@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 7
-last_scanned: "2026-12-18T17:38:17Z"
+last_scanned: "2027-01-01T14:31:25Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#go-transcode:proxychat.net, https://matrix.to/#/#go-transcode-general:proxychat.net]
 issues: [6427]

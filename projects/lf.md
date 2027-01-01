@@ -10,7 +10,7 @@ updated: "2026-04-05T12:38:15Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#lf:matrix.org]
 exodus_score: 2
-last_scanned: "2026-12-30T04:58:59Z"
+last_scanned: "2027-01-01T14:31:25Z"
 ---
 
 Terminal file manager

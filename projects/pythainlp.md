@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-12-31T13:54:59Z"
+last_scanned: "2027-01-01T14:31:25Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#thainlp:matrix.org]
 issues: [4321]

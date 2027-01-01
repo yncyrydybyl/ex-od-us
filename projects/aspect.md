@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2026-12-29T23:06:26Z"
+last_scanned: "2027-01-01T14:31:25Z"
 issues: [5280]
 updated: "2026-04-02T12:28:35Z"
 matrix_rooms: [https://matrix.to/#/#gwb:matrix.org]
