@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#contributing:authelia.com, https://matrix.to/#/#authelia-support:matrix.org.json, https://matrix.to/#/#support:authelia.com, https://matrix.to/#/#community:authelia.com]
 exodus_score: 7
-last_scanned: "2026-12-31T13:54:59Z"
+last_scanned: "2027-01-01T23:16:07Z"
 ---
 
 The Single Sign-On Multi-Factor portal for web apps, now OpenID Certified™

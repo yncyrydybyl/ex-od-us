@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#npins:kack.it]
 exodus_score: 6
-last_scanned: "2027-01-01T05:26:02Z"
+last_scanned: "2027-01-01T23:16:07Z"
 ---
 
 Nix dependency pinning. Very similar to Niv but has a few features that I personally wanted.

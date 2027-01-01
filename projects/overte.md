@@ -8,9 +8,9 @@ status: Active
 issues: [4175]
 updated: "2026-04-05T23:19:45Z"
 matrix_links: []
-matrix_rooms: [https://matrix.to/#/#overte:overte.org, https://matrix.to/#/#overte_general:matrix.org, https://matrix.to/#/#overte:matrix.org]
+matrix_rooms: [https://matrix.to/#/#overte_general:matrix.org, https://matrix.to/#/#overte:overte.org]
 exodus_score: 3
-last_scanned: "2027-01-01T14:31:25Z"
+last_scanned: "2027-01-01T23:16:07Z"
 ---
 
 Overte open source virtual worlds platform.

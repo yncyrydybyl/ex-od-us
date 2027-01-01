@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 3
-last_scanned: "2027-01-01T05:26:02Z"
+last_scanned: "2027-01-01T23:16:07Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#lunatik:matrix.org]
 issues: [6983]

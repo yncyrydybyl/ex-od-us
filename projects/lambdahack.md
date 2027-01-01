@@ -10,7 +10,7 @@ updated: "2024-03-18T07:37:59Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#lambdahack:mozilla.org, https://matrix.to/#/#lambdahack:mozilla.org.svg]
 exodus_score: 5
-last_scanned: "2027-01-01T05:26:02Z"
+last_scanned: "2027-01-01T23:16:07Z"
 ---
 
 Haskell game engine library for roguelike dungeon crawlers; please offer feedback, e.g., after trying out the sample game with the web frontend at

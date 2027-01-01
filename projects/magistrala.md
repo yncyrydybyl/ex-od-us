@@ -12,7 +12,7 @@ verified_note: repo alive, room not checked
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#supermq:matrix.org]
 exodus_score: 5
-last_scanned: "2027-01-01T14:31:25Z"
+last_scanned: "2027-01-01T23:16:07Z"
 ---
 
 Industrial IoT Messaging and Device Management Platform
