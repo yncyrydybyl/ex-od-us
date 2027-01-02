@@ -10,7 +10,7 @@ updated: "2025-12-22T07:57:28Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#guardrail:matrix.org, https://matrix.to/#/#guardrail:matrix.org.svg]
 exodus_score: 3
-last_scanned: "2027-01-01T23:16:07Z"
+last_scanned: "2027-01-02T04:54:19Z"
 ---
 
 Principled code generation from OpenAPI specifications

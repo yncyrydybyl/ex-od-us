@@ -10,7 +10,7 @@ updated: "2026-03-14T03:53:11Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#xmonad:matrix.org]
 exodus_score: 3
-last_scanned: "2027-01-01T23:16:07Z"
+last_scanned: "2027-01-02T04:54:19Z"
 ---
 
 The core of xmonad, a small but functional ICCCM-compliant tiling window manager

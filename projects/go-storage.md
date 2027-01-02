@@ -10,7 +10,7 @@ updated: "2025-01-07T16:33:54Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 2
-last_scanned: "2027-01-01T23:16:07Z"
+last_scanned: "2027-01-02T04:54:19Z"
 ---
 
 A vendor-neutral storage library for Golang: Write once, run on every storage service.

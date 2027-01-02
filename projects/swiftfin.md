@@ -10,7 +10,7 @@ updated: "2026-04-06T00:35:28Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#jellyfin:matrix.org]
 exodus_score: 3
-last_scanned: "2027-01-01T23:16:07Z"
+last_scanned: "2027-01-02T04:54:19Z"
 ---
 
 Native Jellyfin Client for iOS and tvOS 

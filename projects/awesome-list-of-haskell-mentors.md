@@ -10,7 +10,7 @@ updated: "2022-08-31T07:20:51Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#lambdahack:mozilla.org.svg, https://matrix.to/#/#ema:matrix.org.svg, https://matrix.to/#/#ema:matrix.org]
 exodus_score: 3
-last_scanned: "2027-01-01T23:16:07Z"
+last_scanned: "2027-01-02T04:54:19Z"
 ---
 
 An amazing list of Haskell developers who would like to mentor beginner-contributors in open source projects.

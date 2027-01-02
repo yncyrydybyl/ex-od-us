@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 4
-last_scanned: "2026-12-30T13:41:44Z"
+last_scanned: "2027-01-02T04:54:19Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#darktable-user:matrix.org, https://matrix.to/#/#darktable-dev:matrix.org]
 issues: [5787]

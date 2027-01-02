@@ -10,7 +10,7 @@ updated: "2026-03-23T11:08:00Z"
 matrix_links: []
 matrix_rooms: [https://matrix.to/#/#devshell:numtide.com.svg, https://matrix.to/#/#devshell:numtide.com]
 exodus_score: 5
-last_scanned: "2027-01-01T14:31:25Z"
+last_scanned: "2027-01-02T04:54:19Z"
 ---
 
 Per project developer environments

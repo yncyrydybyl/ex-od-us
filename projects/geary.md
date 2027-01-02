@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 2
-last_scanned: "2026-12-29T14:35:04Z"
+last_scanned: "2027-01-02T04:54:19Z"
 issues: [6335]
 updated: "2026-04-05T11:58:16Z"
 matrix_rooms: [https://matrix.to/#/#geary:gnome.org]

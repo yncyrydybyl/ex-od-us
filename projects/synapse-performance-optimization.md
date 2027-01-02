@@ -6,10 +6,10 @@ platform: github
 categories: [Infrastructure]
 status: Active
 matrix_links: []
-matrix_rooms: [https://matrix.to/#/#synapse-dev:matrix.org, https://matrix.to/#/#synapse:matrix.org]
+matrix_rooms: [https://matrix.to/#/#synapse-dev:matrix.org]
 issues: [6]
 updated: "2026-04-06T08:17:35Z"
-last_scanned: "2027-01-01T23:16:07Z"
+last_scanned: "2027-01-02T04:54:19Z"
 verified: true
 verified_note: repo alive, room not checked
 exodus_score: 5

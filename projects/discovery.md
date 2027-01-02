@@ -6,7 +6,7 @@ platform: github
 categories: [Development]
 status: Active
 exodus_score: 0
-last_scanned: "2027-01-01T14:31:25Z"
+last_scanned: "2027-01-02T04:54:19Z"
 issues: [5883]
 updated: "2026-03-21T19:05:36Z"
 matrix_rooms: [https://matrix.to/#/#rust-embedded:matrix.org, https://matrix.to/#/#probe-rs:matrix.org, https://matrix.to/#/#esp-rs:matrix.org]
